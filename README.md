@@ -192,25 +192,11 @@ public class MainActivity extends AppCompatActivity {
 4. After granting both permissions, the application displays the permission status.
 
 **Sample Output:**
+<img width="1080" height="2392" alt="image" src="https://github.com/user-attachments/assets/b6397df7-652b-4d85-b40c-4f0d527ee01e" />
+<img width="1080" height="2392" alt="image" src="https://github.com/user-attachments/assets/55972eb7-a4e2-45c0-9a60-488d77b3d990" />
+<img width="1080" height="2392" alt="image" src="https://github.com/user-attachments/assets/828cd479-6d88-4c37-9465-4f31f1227445" />
+<img width="1080" height="2392" alt="image" src="https://github.com/user-attachments/assets/a681c6bc-6cbb-4a6b-9f38-26523c1dddc0" />
 
-```text
-Request Permissions
-
-Camera and Storage Permissions Granted
-```
-
-If the user denies either permission:
-
-```text
-Camera or Storage Permission Denied
-```
-
-**Screenshots:**
-
-- Initial application screen.
-- Camera permission request dialog.
-- Storage permission request dialog.
-- Final screen showing Camera and Storage Permissions Granted.
 
 ## RESULT
 
